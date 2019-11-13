@@ -1,5 +1,11 @@
 Welcome to the MRCNN-3D wiki!
 
+# Setting CUDA path and adding environment variables. 
+`CUDA_PATH=/usr/local/cuda/` <br/>
+`export PATH=/usr/local/cuda-8.0/bin:$PATH` (not sure if needed) <br/>
+`export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH` (not sure if needed) </br>
+
+# Building NMS & ROI Align CUDA functions.
 arch is defaulted to sm_35, change depending on GPU architecture used
 
 `cd cuda_functions/nms_xD/src/cuda/` <br/>
